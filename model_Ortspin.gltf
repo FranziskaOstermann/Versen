@@ -1,0 +1,235 @@
+{
+    "asset": {
+        "version": "2.0",
+        "generator": "Open Asset Import Library (assimp v5.2.cf7d3637)"
+    },
+    "extensionsUsed": [
+        "KHR_materials_volume",
+        "FB_ngon_encoding"
+    ],
+    "accessors": [
+        {
+            "bufferView": 0,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 54738,
+            "type": "VEC3",
+            "max": [
+                22.219497680664064,
+                39.92680740356445,
+                -0.3692483901977539
+            ],
+            "min": [
+                -8.979229927062989,
+                -19.025634765625,
+                -13.543707847595215
+            ]
+        },
+        {
+            "bufferView": 1,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 54738,
+            "type": "VEC3",
+            "max": [
+                0.9999228715896606,
+                0.9999232888221741,
+                0.9999966621398926
+            ],
+            "min": [
+                -0.9998607039451599,
+                -0.9999361634254456,
+                -1.0
+            ]
+        },
+        {
+            "bufferView": 2,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 54738,
+            "type": "VEC2",
+            "max": [
+                0.6105642318725586,
+                1.0
+            ],
+            "min": [
+                0.0,
+                0.3857213854789734
+            ]
+        },
+        {
+            "bufferView": 3,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 54738,
+            "type": "VEC4",
+            "max": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "min": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "bufferView": 4,
+            "byteOffset": 0,
+            "componentType": 5125,
+            "count": 54738,
+            "type": "SCALAR",
+            "max": [
+                54737
+            ],
+            "min": [
+                0
+            ]
+        }
+    ],
+    "buffers": [
+        {
+            "byteLength": 2846376,
+            "uri": "result.bin"
+        }
+    ],
+    "bufferViews": [
+        {
+            "buffer": 0,
+            "byteOffset": 0,
+            "byteLength": 656856,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 656856,
+            "byteLength": 656856,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 1313712,
+            "byteLength": 437904,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 1751616,
+            "byteLength": 875808,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 2627424,
+            "byteLength": 218952,
+            "target": 34963
+        }
+    ],
+    "materials": [
+        {
+            "name": "Material #55",
+            "pbrMetallicRoughness": {
+                "metallicFactor": 0.0,
+                "roughnessFactor": -2.200000047683716
+            }
+        }
+    ],
+    "meshes": [
+        {
+            "name": "Buchskulptur_Ortspin",
+            "primitives": [
+                {
+                    "mode": 4,
+                    "material": 0,
+                    "indices": 4,
+                    "attributes": {
+                        "POSITION": 0,
+                        "NORMAL": 1,
+                        "TEXCOORD_0": 2,
+                        "COLOR_0": 3
+                    }
+                }
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "name": "RootNode",
+            "children": [
+                1
+            ]
+        },
+        {
+            "name": "Buchskulptur_Ortspin_$AssimpFbx$_Translation",
+            "matrix": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.7523682117462158,
+                13.543739318847657,
+                14.441831588745118,
+                1.0
+            ],
+            "children": [
+                2
+            ]
+        },
+        {
+            "name": "Buchskulptur_Ortspin_$AssimpFbx$_PreRotation",
+            "matrix": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -4.371138828673793e-8,
+                -1.0,
+                0.0,
+                0.0,
+                1.0,
+                -4.371138828673793e-8,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "children": [
+                3
+            ]
+        },
+        {
+            "name": "Buchskulptur_Ortspin",
+            "mesh": 0,
+            "extras": {
+                "UserProperties": "",
+                "IsNull": false,
+                "DefaultAttributeIndex": 0,
+                "InheritType": 1,
+                "MaxHandle": 3331,
+                "RotationActive": true,
+                "ScalingMax": null
+            }
+        }
+    ],
+    "scenes": [
+        {
+            "nodes": [
+                0
+            ]
+        }
+    ],
+    "scene": 0
+}
